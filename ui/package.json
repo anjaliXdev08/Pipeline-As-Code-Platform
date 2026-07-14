@@ -128,7 +128,7 @@
         "ts-node": "^10.9.2",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.46.0",
-        "uuid": "^13.0.0",
+        "uuid": "^14.0.1",
         "vite": "npm:rolldown-vite@latest",
         "vitest": "^3.2.4",
         "vue-tsc": "^3.1.1"
